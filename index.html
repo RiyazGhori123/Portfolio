@@ -1,655 +1,590 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Riyaz Ghori || Portfolio website</title>
-    <link rel="website icon" href="./img/logo.jpg">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="mobile.css">
-    <link rel="stylesheet" href="contact.css">
-    <link rel="stylesheet" href="contact-responsive.css">
-    <link rel="stylesheet" href="experience-list.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riyaz Ghori Shaik | Sr AI Engineer &amp; Full-Stack Developer</title>
+  <meta name="description" content="Riyaz Ghori Shaik — Sr AI Engineer at Genpact building production-grade RAG platforms, agentic AI workflows, and full-stack cloud-native applications with Python, FastAPI, React, Angular, Azure and AWS.">
+  <meta name="theme-color" content="#0a0e17">
+  <meta property="og:title" content="Riyaz Ghori Shaik | Sr AI Engineer &amp; Full-Stack Developer">
+  <meta property="og:description" content="Production-grade RAG platforms, agentic AI and full-stack cloud applications.">
+  <meta property="og:image" content="./img/about-me-pic2.png">
+  <link rel="icon" href="./img/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <div class="logo"><span>R</span>iyaz.</div>
-        <ul class="navlist">
-            <li><a href="#home"style="--i:1;">Home</a></li>
-            <li><a href="#about"style="--i:2;">About</a></li>
-            <li><a href="#services"style="--i:3;">Services</a></li>
-            <li><a href="#skills"style="--i:4;">Skills</a></li>
-            <li><a href="#projects"style="--i:5;">Projects</a></li>
-            <li><a href="#contact"style="--i:6;">Contact</a></li>
-        </ul>
-    <div id = "menu-icon" class="bx bx-menu" role="button" aria-label="Toggle navigation" aria-expanded="false"></div>
-    </header>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <section id="home" class="home">
-    <div class="home-content scroll-scale">
-      <h1>Hi, I'm Shaik Riyaz Ghori</h1>
-            <div class="change-text">
-                <h3>I'm </h3>
-                <h3>
-                    <span class="word">Data&nbsp;Scientist</span>
-                    <span class="word">Data &nbsp;Analyst</span>
-                    <span class="word">Web&nbsp; Developer</span>
-                </h3>
-            </div>
-      <p >
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Primary">
+      <a href="#home" class="logo" aria-label="Riyaz Ghori Shaik — home">
+        <span class="logo-mark">R</span><span class="logo-text">Riyaz<span class="accent">.</span></span>
+      </a>
 
-A passionate Data Engineer and Full-Stack Developer with a strong foundation in Python, Java, and modern web technologies.
-I love building intelligent systems that connect data, insights, and user experience. I’ve worked on end-to-end data pipelines, web scraping engines, and RAG (Retrieval-Augmented Generation) applications using Azure OpenAI and LangChain.
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
 
-Currently, I’m focused on solving real-world data challenges — from data ingestion and transformation to intelligent querying and automation — through cloud, AI, and modern engineering practices.</p>
-            <br>
-            <div class="info-box">
-                <div class="email-info">
-                    <h5>Email :</h5>
-                    <span>riyazghori124@gmail.com</span>
-                </div>
-            </div>
-            <br>
-      <div class="btn-box">
-        <a href="#contact" class="btn">Hire Me <i class='bx bxs-chevrons-down' ></i></a>
-        <a href="#projects" class="btn">Portfolio <i class='bx bx-briefcase' ></i></a>
-        <a href="./img/Shaik-Riyaz-Ghori-.pdf" target="_blank" class="btn">Resume <i class='bx bx-download' ></i></a>
+      <div class="nav-actions">
+        <a href="./Riyaz_Ghori_Shaik_AI.pdf" class="btn btn-sm btn-outline nav-resume" target="_blank" rel="noopener">Resume <i class='bx bx-download'></i></a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+          <i class='bx bx-menu'></i>
+        </button>
       </div>
-            <div class="social-icons">
-                    <a href="https://www.instagram.com/_urstruly_riyaz/" target="_blank"><i class='bx bxl-instagram' ></i></a>
-                    <a href="https://github.com/RiyazGhori123" target="_blank"><i class='bx bxl-github' ></i></a>
-                    <a href="https://www.linkedin.com/in/riyaz-ghori-shaik/" target="_blank"><i class='bx bxl-linkedin' ></i></a>
-                    <a href="https://public.tableau.com/app/profile/riyaz.ghori.shaik" target="_blank"><i class='bx bx-line-chart' ></i></a>
-                    <a href="https://www.hackerrank.com/riyaz_shaik20" target="_blank"><i class='bx bx-code-block'></i></a>
-                  </div>  
-             </div>     
+    </nav>
+  </header>
 
-       <div class="home-image scroll-scale" >
-        <div class="img-box">
-          <img src="img/about-me-pic2.png" alt="Portrait of Shaik Riyaz Ghori">
-        </div>    
+  <main id="main">
 
-                <div class="liquid-shape">
-                    <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" id="blobSvg">
-                        <path fill="#12f7ff">
-                            <animate attributeName="d"
-                                dur="10000ms"
-                                repeatCount="indefinite"
-                                values="M424.5,304.5Q440,359,382.5,370Q325,381,287.5,399.5Q250,418,205.5,411Q161,404,115.5,379Q70,354,35.5,302Q1,250,47.5,205Q94,160,131,134Q168,108,209,98Q250,88,309.5,66.5Q369,45,389.5,101Q410,157,409.5,203.5Q409,250,424.5,304.5Z;
-                                
-                                M421,298Q416,346,374,369Q332,392,291,436Q250,480,208.5,437Q167,394,120,373Q73,352,77.5,301Q82,250,71,195.5Q60,141,104.5,108Q149,75,199.5,76.5Q250,78,303,72Q356,66,376,116Q396,166,411,208Q426,250,421,298Z;
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow"><span class="status-dot"></span> Sr AI Engineer @ Genpact · Bangalore</p>
+          <h1>Hi, I'm <span class="gradient-text">Riyaz Ghori Shaik</span></h1>
+          <p class="hero-role">
+            I build
+            <span class="typed" id="typed" aria-live="polite">production-grade RAG platforms</span><span class="caret" aria-hidden="true"></span>
+          </p>
+          <p class="hero-summary">
+            Senior engineer working across <strong>Generative AI</strong>, <strong>full-stack development</strong> and
+            <strong>cloud-native backends</strong>. I turn complex AI use cases into reliable, measurable,
+            production-ready systems using Python, FastAPI, React, Angular, Azure and AWS.
+          </p>
 
-                                M460,312Q465,374,419.5,419.5Q374,465,312,433.5Q250,402,206,402.5Q162,403,117.5,377.5Q73,352,37.5,301Q2,250,29,194Q56,138,94,91.5Q132,45,191,29.5Q250,14,294,55.5Q338,97,389.5,118.5Q441,140,448,195Q455,250,460,312Z;
-
-                                M429,289Q385,328,375.5,389.5Q366,451,308,432.5Q250,414,198,422.5Q146,431,123.5,383.5Q101,336,88,293Q75,250,55,188Q35,126,92,100.5Q149,75,199.5,69.5Q250,64,298.5,73Q347,82,372,123.5Q397,165,435,207.5Q473,250,429,289Z;
-
-                                M418.5,291.5Q394,333,366,368Q338,403,294,448Q250,493,205,449.5Q160,406,110,383Q60,360,58,305Q56,250,62.5,198Q69,146,103,99.5Q137,53,193.5,35.5Q250,18,308,33.5Q366,49,412,89.5Q458,130,450.5,190Q443,250,418.5,291.5Z;
-
-                                M424.5,304.5Q440,359,382.5,370Q325,381,287.5,399.5Q250,418,205.5,411Q161,404,115.5,379Q70,354,35.5,302Q1,250,47.5,205Q94,160,131,134Q168,108,209,98Q250,88,309.5,66.5Q369,45,389.5,101Q410,157,409.5,203.5Q409,250,424.5,304.5Z;
-
-
-                                "
-                            ></animate>
-                        </path>
-                      </svg>
-                </div>
-                <div class="liquid-shape">
-                    <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" id="blobSvg">
-                        <path fill="#12f7ff">
-                            <animate attributeName="d"
-                                dur="10000ms"
-                                repeatCount="indefinite"
-                                values="M424.5,304.5Q440,359,382.5,370Q325,381,287.5,399.5Q250,418,205.5,411Q161,404,115.5,379Q70,354,35.5,302Q1,250,47.5,205Q94,160,131,134Q168,108,209,98Q250,88,309.5,66.5Q369,45,389.5,101Q410,157,409.5,203.5Q409,250,424.5,304.5Z;
-                                
-                                M421,298Q416,346,374,369Q332,392,291,436Q250,480,208.5,437Q167,394,120,373Q73,352,77.5,301Q82,250,71,195.5Q60,141,104.5,108Q149,75,199.5,76.5Q250,78,303,72Q356,66,376,116Q396,166,411,208Q426,250,421,298Z;
-
-                                M460,312Q465,374,419.5,419.5Q374,465,312,433.5Q250,402,206,402.5Q162,403,117.5,377.5Q73,352,37.5,301Q2,250,29,194Q56,138,94,91.5Q132,45,191,29.5Q250,14,294,55.5Q338,97,389.5,118.5Q441,140,448,195Q455,250,460,312Z;
-
-                                M429,289Q385,328,375.5,389.5Q366,451,308,432.5Q250,414,198,422.5Q146,431,123.5,383.5Q101,336,88,293Q75,250,55,188Q35,126,92,100.5Q149,75,199.5,69.5Q250,64,298.5,73Q347,82,372,123.5Q397,165,435,207.5Q473,250,429,289Z;
-
-                                M418.5,291.5Q394,333,366,368Q338,403,294,448Q250,493,205,449.5Q160,406,110,383Q60,360,58,305Q56,250,62.5,198Q69,146,103,99.5Q137,53,193.5,35.5Q250,18,308,33.5Q366,49,412,89.5Q458,130,450.5,190Q443,250,418.5,291.5Z;
-
-                                M424.5,304.5Q440,359,382.5,370Q325,381,287.5,399.5Q250,418,205.5,411Q161,404,115.5,379Q70,354,35.5,302Q1,250,47.5,205Q94,160,131,134Q168,108,209,98Q250,88,309.5,66.5Q369,45,389.5,101Q410,157,409.5,203.5Q409,250,424.5,304.5Z;
-
-
-                                "
-                            ></animate>
-                        </path>
-                      </svg>
-                </div>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">Let's talk <i class='bx bx-right-arrow-alt'></i></a>
+            <div class="resume-group">
+              <a href="./Riyaz_Ghori_Shaik_AI.pdf" class="btn btn-outline" target="_blank" rel="noopener"><i class='bx bx-brain'></i> AI Resume</a>
+              <a href="./Riyaz_Ghori_Shaik_FDS.pdf" class="btn btn-outline" target="_blank" rel="noopener"><i class='bx bx-code-alt'></i> Full-Stack Resume</a>
             </div>
+          </div>
+
+          <ul class="socials" aria-label="Social profiles">
+            <li><a href="https://www.linkedin.com/in/riyaz-ghori-shaik/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a></li>
+            <li><a href="https://github.com/RiyazGhori123" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a></li>
+            <li><a href="https://public.tableau.com/app/profile/riyaz.ghori.shaik" target="_blank" rel="noopener" aria-label="Tableau Public"><i class='bx bx-line-chart'></i></a></li>
+            <li><a href="https://www.hackerrank.com/riyaz_shaik20" target="_blank" rel="noopener" aria-label="HackerRank"><i class='bx bx-code-block'></i></a></li>
+            <li><a href="mailto:riyazghori124@gmail.com" aria-label="Email"><i class='bx bx-envelope'></i></a></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait">
+            <div class="portrait-ring" aria-hidden="true"></div>
+            <img src="img/about-me-pic2.png" alt="Portrait of Riyaz Ghori Shaik" width="375" height="471">
+          </div>
+          <div class="float-card fc-1" aria-hidden="true"><i class='bx bx-network-chart'></i> RAG · Agentic AI</div>
+          <div class="float-card fc-2" aria-hidden="true"><i class='bx bx-layer'></i> FastAPI · React · Angular</div>
+          <div class="float-card fc-3" aria-hidden="true"><i class='bx bx-cloud'></i> Azure · AWS · Databricks</div>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="stats reveal" aria-label="Impact highlights">
+          <li><strong>~90%</strong><span>better answer relevance on an enterprise RAG platform</span></li>
+          <li><strong>~40%</strong><span>lower retrieval and application latency</span></li>
+          <li><strong>~99%</strong><span>less manual analysis on an AI insurance platform</span></li>
+          <li><strong>7</strong><span>AI agents orchestrated in a forecasting platform</span></li>
+        </ul>
+      </div>
     </section>
 
-   <!-- About section -->
-        <section id="about" class="about">
-          <div class="img-about">
-          </div>
-              <div class="about-content scroll-scale">
-                  <span>Let me introduce myself</span>
-                  <h2>About Me</h2>
-                  <!-- <h3>A story of good</h3> -->
-                  <!-- <h3 class="h3 service-title">What i can do</h3> -->
-                  <p>As a Software Engineer, I have been actively involved in end-to-end application development, encompassing both frontend and backend systems. My role includes building scalable web applications, implementing and managing deployments, and integrating modern AI capabilities using LLMs and agentic AI models.</p>
-              </div>    
-                  <!--
-              - #Education
-            -->
-            <div class="content-wrapper scroll-scale">
-              <!-- Tab Navigation -->
-              <div class="tab-navigation">
-                <button class="tab-btn active" data-tab="education">Education</button>
-                <button class="tab-btn" data-tab="experience">Experience</button>
-                <div class="tab-indicator"></div>
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-tag">01 — About</span>
+          <h2>Engineering AI that ships</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a <strong>Sr AI Engineer</strong> at <strong>Genpact</strong> in Bangalore. I started there as a Data Engineering
+              intern in January 2024 and moved into a full-time role that July. I work end to end: designing retrieval and LLM pipelines,
+              building the FastAPI services behind them, and shipping the React and Angular interfaces people actually use.
+            </p>
+            <p>
+              My work spans <strong>Retrieval-Augmented Generation</strong>, <strong>multi-agent systems</strong>, recommendation and
+              ranking pipelines, and <strong>Databricks Lakehouse</strong> data engineering on Azure and AWS. I care about maintainable
+              systems, measurable results such as Precision@K, NDCG and latency, and products that solve real business problems.
+            </p>
+            <div class="award">
+              <i class='bx bx-award'></i>
+              <div>
+                <strong>Individual Value Driven Employee</strong>
+                <span>Awarded at Genpact for high-quality delivery, ownership and contributions to AI/ML project outcomes.</span>
               </div>
+            </div>
+          </div>
 
-              <!-- Tab Content -->
-              <div class="tabs-content">
-                <!-- Education Tab -->
-                <div class="education-content tab-pane active" id="education">
-                  <ol class="timeline-list">            
-                    <li class="timeline-item">
-                      <div class="contact-info">
-                        <a href="https://niituniversity.in/" target="_blank" class="contact-link"><h3><b>NIIT University</b></h3></a>
-                      </div>
-                      <span>2020 — 2024</span>
-                      <p class="timeline-text">
-                        B.Tech (Hons.), Data Science
-                        <span>CGPA : 7.79/10</span>
-                      </p>
-                    </li>
-      
-                  <li class="timeline-item">
-                    <div class="contact-info">
-                      <a href="https://indiapl.com/andhra/narayana-junior-college-779711" target="_blank" class="contact-link"><h3><b>Narayana Jr college</b></h3></a>
-                    </div>
-                    <span>2018 — 2020</span>
-      
-                    <p class="timeline-text">
-                      Andhra Pradesh state board of senior secondary (XII)
-                      <span>MARKS : 958/1000</span>
-                      <a href="./img/InterMe.pdf" target="_blank" class="contact-link" style="color: rgb(255, 255, 255);"><h4>Marks card</h4></a>
-                    </p>
-      
-                  </li>
-      
-                  <li class="timeline-item">
-                      <div class="contact-info">
-                        <a href="https://www.facebook.com/SunflowerInternationalSchools/" target="_blank" class="contact-link"><h3><b>Vijaya Sri SunFlower High School</b></h3></a>
-                      </div>
-                      <span>2007 — 2018</span>
-                      <p class="timeline-text">
-                        CCE board of secondary (X)
-                        <span>CGPA : 9.7/10</span>
-                        <a href="./img/10th Me.pdf" target="_blank" class="contact-link" style="color: rgb(255, 255, 255);"><h4>Marks card</h4></a>
-                      </p>  
-                    </li>
-                  </ol>
-                </div>
-                <!-- Experience Tab -->
-                <div class="experience-content tab-pane" id="experience">
-                  <ol class="timeline-list">
-
-                    <li class="timeline-item">
-                    <div class="contact-info">
-                      <h3 class="contact-link"><b>Data Engineer</b></h3>
-                    </div>
-                    <span>Jul 2024 - Present</span>
-      
-                    <div class="timeline-text">
-                    <span>Genpact</span>
-                    <ul>
-                      <li>Successfully transitioned from internship to full-time role as Data Engineer</li>
-                      <li>Working on production-grade projects, R&D initiatives, and POCs focused on <strong>RAG</strong>, <strong>Generative AI</strong>, and Cloud-based Automation</li>
-                      <li>Implementing solutions across multiple cloud platforms including <strong>Azure</strong>, <strong>AWS</strong>, and <strong>Databricks</strong></li>
-                    </ul>
-                    </div>
-                    </li>
-
-                    <li class="timeline-item">
-                    <div class="contact-info">
-                      <h3 class="contact-link"><b>Data Engineering Intern</b></h3>
-                    </div>
-                    <span>10 January, 2024 - 28 Jun, 2024</span>
-      
-                    <div class="timeline-text">
-                    <span>Genpact</span></a> 
-                   <ul>
-  <li>Developed a Web Scraping Engine with <strong>Flask</strong> (backend), <strong>React</strong> (frontend), and <strong>PostgreSQL</strong> (database) to automate data extraction and management.</li>
-  <li>Integrated <strong>Azure OpenAI</strong> and <strong>LangChain</strong> to implement <strong>RAG-based intelligent querying</strong> over scraped data.</li>
-  <li>Collaborated with cross-cloud teams (<strong>AWS</strong>, <strong>GCP</strong>) to explain and adapt <strong>Azure RAG implementation</strong> for multi-cloud use cases.</li>
-  <li>Conducted a detailed comparison report of <strong>RAG implementations</strong> across <strong>Azure</strong>, <strong>AWS</strong>, and <strong>GCP</strong> and presented the findings to senior teams.</li>
-  <li>Deployed applications on <strong>Azure VMs</strong> with <strong>Docker</strong>, focusing on performance and scalability.</li>
-</ul>
-                    </div>
-                  </li>
-
-                  <li class="timeline-item">
-      
-                    <div class="contact-info">
-                      <a href="https://drive.google.com/file/d/1yFusl5wdXKouSekSaTpLFL7aT406xSZq/view?usp=sharing" target="_blank"class="contact-link"><h3><b>Data Science</b></h3></a>
-                    </div>
-                    <span>02 Jun, 2022 - 31 Jul, 2022</span>
-      
-                    <p class="timeline-text">
-                   <a href="https://www.teachnook.com/" target="_blank" class="contact-link" ><span>TEACHNOOK</span></a> 
-                   <p>I gained hands-on experience in data preprocessing, model development, and evaluation. I conducted exploratory data analysis and utilized data visualization tools to communicate insights effectively</p>
-                    </p>
-                  </li>
-
-                  <li class="timeline-item">
-                    <div class="contact-info">
-                      <a href="https://newsletter.niituniversity.in/index.php/2019/05/05/white-house-day/" target="_blank" class="contact-link"><h3><b>House Captain</b></h3></a>
-                      <span>01 Dec, 2022 - o1 Dec, 2023</span>
-                  </div>
-                  <p class="timeline-text">
-                    <p>Led and motivated a large student team in planning and executing various house activities and competitions, directly contributing to overall house performance. Cultivated exceptional <strong>leadership</strong>, <strong>teamwork</strong>, and ,<strong>organizational skills</strong> under pressure.</p>
-                     </p>
-                  </li>
-      
-                </ol>
+          <div class="focus-cards">
+            <article class="focus-card reveal">
+              <i class='bx bx-brain'></i>
+              <h3>Generative &amp; Agentic AI</h3>
+              <p>RAG platforms with hybrid and vector search, multi-agent orchestration, LLM evaluation and prompt engineering.</p>
+            </article>
+            <article class="focus-card reveal">
+              <i class='bx bx-code-alt'></i>
+              <h3>Full-Stack Engineering</h3>
+              <p>React and Angular frontends on FastAPI and Flask microservices, with JWT, RBAC and async processing.</p>
+            </article>
+            <article class="focus-card reveal">
+              <i class='bx bx-data'></i>
+              <h3>Data &amp; Cloud</h3>
+              <p>Databricks, PySpark, Delta Lake and ADF pipelines, deployed on Azure and AWS with Docker and CI/CD.</p>
+            </article>
           </div>
         </div>
-        </section>
-
-      <!-- Section -->
-      <section id="services" class="services">
-        <div class="main-text">
-          <span>What i will do for you</span>
-        </div>
-
-        <div class="section-services scroll-bottom">
-          <div class="service-box">
-            <i class='bx bx-line-chart service-icon' ></i>
-            <br>
-              <h3>Data Science</h3>
-              <p>
-                Expert in statistical modeling, machine learning, and data mining. I use advanced algorithms to extract insights, build predictive models, and solve complex business problems. I enable data-driven decision-making and innovation.
-              </p>
-              <div class="btn-box service-btn">
-                <a href="#" class="btn">Read More</a>
-              </div>
-          </div>
-          <div class="service-box">
-            <i class='bx bx-code-block service-icon' ></i>
-            <br>
-              <h3>Python Programming</h3>
-              <p>
-                 I develop robust and efficient solutions for various applications. From scripting to developing complex algorithms, I leverage Python's versatility to build scalable and high-performance applications.
-              </p>
-              <div class="btn-box service-btn">
-                <a href="#" class="btn">Read More</a>
-              </div>
-          </div>
-          <div class="service-box">
-            <i class='bx bx-desktop service-icon' ></i>
-            <br>
-              <h3>Web Development</h3>
-              <p>
-                As a web developer, I create captivating and responsive websites using the latest front-end and back-end technologies. I prioritize user experience and employ best practices to deliver seamless and visually appealing web experiences.
-              </p>
-              <div class="btn-box service-btn">
-                <a href="#" class="btn">Read More</a>
-              </div>
-          </div>
-          <div class="service-box">
-            <i class='bx bxl-graphql service-icon' ></i>
-            <br>
-              <h3>Data Visualizations</h3>
-              <p>
-                I create stunning and informative data visualizations, presenting complex data in a clear and engaging manner. My visuals help clients gain insights, identify trends, and make data-driven decisions with ease.
-              </p>
-              <div class="btn-box service-btn">
-                <a href="#" class="btn">Read More</a>
-              </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Skills -->
-      <section id="skills" class="skills">
-        <div class="main-text scroll-scale">
-          <span>technical And professional</span>
-          <h2>My Skills</h2>
-        </div>
-        
-        <div class="skill-main scroll-scale">
-          <div class="skill-left">
-            <h3>Technical Skills</h3>
-            <div class="skill-bar">
-              <div class="info">
-                <p>PYTHON</p>
-                <P>80%</P>
-              </div>
-              <div class="bar">
-                <span class="python"></span>
-              </div>
-            </div>
-            <div class="skill-bar">
-              <div class="info">
-                <p>R</p>
-                <P>75%</P>
-              </div>
-              <div class="bar">
-                <span class="r"></span>
-              </div>
-            </div>
-
-            <div class="skill-bar">
-              <div class="info">
-                <p>SQL</p>
-                <P>85%</P>
-              </div>
-              <div class="bar">
-                <span class="sql"></span>
-              </div>
-            </div>
-
-            <div class="skill-bar">
-              <div class="info">
-                <p>EXCEL</p>
-                <P>80%</P>
-              </div>
-              <div class="bar">
-                <span class="excel"></span>
-              </div>
-            </div>
-
-            <div class="skill-bar">
-              <div class="info">
-                <p>TABLEAU</p>
-                <P>70%</P>
-              </div>
-              <div class="bar">
-                <span class="tableau"></span>
-              </div>
-            </div>
-
-            <div class="skill-bar">
-              <div class="info">
-                <p>STATISTICS AND PROBABILITY </p>
-                <P>75%</P>
-              </div>
-              <div class="bar">
-                <span class="statistics-probability"></span>
-              </div>
-            </div>
-
-            <div class="skill-bar">
-              <div class="info">
-                <p>BIG DATA</p>
-                <P>80%</P>
-              </div>
-              <div class="bar">
-                <span class="bigdata"></span>
-              </div>
-            </div>
-
-            <div class="skill-bar">
-              <div class="info">
-                <p>NATURAL LANGUAGE PROCESSING</p>
-                <P>60%</P>
-              </div>
-              <div class="bar">
-                <span class="natural-language-processing"></span>
-              </div>
-            </div>
-
-            <div class="skill-bar">
-              <div class="info">
-                <p>GIT</p>
-                <P>85%</P>
-              </div>
-              <div class="bar">
-                <span class="git"></span>
-              </div>
-            </div>
-
-            <div class="skill-bar">
-              <div class="info">
-                <p>MERN STACK</p>
-                <P>65%</P>
-              </div>
-              <div class="bar">
-                <span class="mern-stack"></span>
-              </div>
-            </div>
-          </div>
-          <div class="skill-right">
-            <h3>Professional Skills</h3>
-            <div class="professional">
-                <div class="box">
-                   <div class="circle" data-dots="40" data-percent="90"></div>
-                       <div class="text">
-                         <big>90%</big>
-                         <small>Time Management</small>
-                  </div>
-                </div>
-
-              <div class="box">
-                <div class="circle" data-dots="40" data-percent="80"></div>
-                  <div class="text">
-                    <big>80%</big>
-                    <small>Problem-Solving</small>
-                  </div>
-                </div>
-
-              <div class="box">
-                <div class="circle" data-dots="40" data-percent="85"></div>
-                  <div class="text">
-                    <big>85%</big>
-                    <small>Teamwork</small>
-                  </div>
-              </div>
-
-              <div class="box">
-                <div class="circle" data-dots="40" data-percent="90"></div>
-                  <div class="text">
-                    <big>90%</big>
-                    <small>Communication</small>
-                  </div>
-                </div>
-              </div>
-          </div> 
-        </div>
-      </section>
-
-      <!-- Projects/////////////////////////// -->
-
-      <section id="projects" class="projects">
-        <div class="main-text scroll-scale">
-          <span>Take a look at</span>
-          <h2>My Portfolio</h2>
-        </div>
-      
-        <div class="container scroll-top">
-          <div class="filter-buttons">
-            <button class="btn" data-filter="all">ALL</button>
-            <button class="btn" data-filter=".data-science">Data Science</button>
-            <button class="btn" data-filter=".web-development">Web Development</button>
-            <button class="btn" data-filter=".tableau">Tableau</button>
-          </div>
-
-          <div class="portfolio-gallery scroll-bottom">
-            <dvi class="port-box mix data-science">
-                <div class="port-image">
-                  <img src="./img/r & d.png" alt="">
-                </div>
-                <div class="port-content">
-                  <h3>DEVELOP AN OPTIMIZED FRAMEWORK FOR ANALYSIS OF STATIC AND RAPID IOT DATA</h3>
-                  <a href="https://docs.google.com/presentation/d/19_X66ADx_qppba62XKs7pTYD0NgYPI5kKRaTDHhalfQ/edit#slide=id.g24b5117ce25_2_155" target="_blank"><i class='bx bx-link-external'></i></a>
-                  <a href=""><i class='bx bxl-github' ></i></a>
-                </div>
-            </dvi>
-
-            <dvi class="port-box mix web-development">
-              <div class="port-image">
-                <img src="./img/niit3.jpg" alt="">
-              </div>
-              <div class="port-content">
-                <h3>HEALTHCARE NU: EMPOWERING COLLAGE HEALTHCARE WITH MERN STACK APPLICATION</h3>
-                <!-- <a href=""><i class='bx bx-link-external'></i></a> -->
-                <a href="https://github.com/RiyazGhori123/NU_HC" target="_blank"><i class='bx bxl-github' ></i></a>
-              </div>
-          </dvi>
-
-          <dvi class="port-box mix data-science">
-            <div class="port-image">
-              <img src="./img/Story 1.png" alt="">
-            </div>
-            <div class="port-content">
-              <h3>NYC_airbnb ANALYSIS USING SQL</h3>
-              <a href="https://public.tableau.com/app/profile/riyaz.ghori.shaik/viz/NYC_airbnb_16883959763740/Story1" target="_blank"><i class='bx bx-link-external'></i></a>
-              <a href="https://github.com/RiyazGhori123/NYC_airbnb" target="_blank"><i class='bx bxl-github' ></i></a>
-            </div>
-        </dvi>
-
-        <dvi class="port-box mix data-science">
-          <div class="port-image">
-            <img src="./img/amazon.png" alt="">
-          </div>
-          <div class="port-content">
-            <h3>AMAZON SALES DATA ANALYSIS</h3>
-            <a href="https://public.tableau.com/app/profile/riyaz.ghori.shaik/viz/AmazonSalesinIndia_16920837319800/Dashboard1" target="_blank"><i class='bx bx-link-external'></i></a>
-            <a href="https://github.com/RiyazGhori123/Amazon_Data_Analysis/tree/master" target="_blank"><i class='bx bxl-github' ></i></a>
-          </div>
-      </dvi>
-
-      <dvi class="port-box mix web-development">
-        <div class="port-image">
-          <img src="./img/notepad .png" alt="">
-        </div>
-        <div class="port-content">
-          <h3>NOTEPAD WEB APP</h3>
-          <!-- <a href=""><i class='bx bx-link-external'></i></a> -->
-          <a href="https://github.com/RiyazGhori123/NotepadAPP" target="_blank"><i class='bx bxl-github' ></i></a>
-        </div>
-    </dvi>
-
-    <dvi class="port-box mix tableau">
-      <div class="port-image">
-        <img src="./img/tableaulogo.png" alt="">
       </div>
-      <div class="port-content">
-        <h3>TABLEAU DASHBOARDS</h3>
-        <a href="https://public.tableau.com/app/profile/riyaz.ghori.shaik" target="_blank" target="blank"><i class='bx bx-link-external'></i></a>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-tag">02 — Experience</span>
+          <h2>Where I've worked</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="tl-item reveal">
+            <div class="tl-marker" aria-hidden="true"></div>
+            <div class="tl-card">
+              <div class="tl-head">
+                <div>
+                  <h3>Sr AI Engineer <span class="muted">/ Sr Software Engineer</span></h3>
+                  <p class="tl-org"><i class='bx bx-buildings'></i> Genpact · Bangalore</p>
+                </div>
+                <span class="tl-date">Jul 2024 — Present</span>
+              </div>
+              <p class="tl-summary">
+                Building enterprise AI platforms and full-stack applications: React/Angular frontends, Python &amp; FastAPI services,
+                PostgreSQL, and cloud integrations on Azure and AWS, delivered with cross-functional Agile teams.
+              </p>
+
+              <div class="tl-projects">
+                <div class="tl-project">
+                  <h4><i class='bx bx-search-alt'></i> Enterprise AI Platform</h4>
+                  <ul>
+                    <li>Architected a cloud-native <strong>RAG platform</strong> (FastAPI, Azure AI Search, Azure OpenAI, LangChain) with semantic, vector and hybrid retrieval, improving answer relevance by <strong>~90%</strong> and cutting retrieval latency by <strong>~40%</strong>.</li>
+                    <li>Built candidate generation and ML ranking pipelines, evaluated with Precision@K, Recall@K, MAP@K, NDCG@K and Hit Rate.</li>
+                  </ul>
+                </div>
+                <div class="tl-project">
+                  <h4><i class='bx bx-git-branch'></i> Agentic AI Forecasting Platform</h4>
+                  <ul>
+                    <li>Developed a <strong>multi-agent system of 7 AI agents</strong> covering EDA, outlier detection, seasonality, stationarity, model selection, fitting and forecasting.</li>
+                    <li>Built FastAPI services connecting LLM conversational workflows with interactive visualisations.</li>
+                  </ul>
+                </div>
+                <div class="tl-project">
+                  <h4><i class='bx bx-shield-quarter'></i> AI Insurance Platform</h4>
+                  <ul>
+                    <li>Combined structured financial and unstructured medical data for risk scoring, reducing manual analysis by <strong>~99%</strong>.</li>
+                    <li>Built an <strong>AWS Bedrock</strong> recommendation engine with Explainable AI and document summarisation (<strong>~96%</strong> validation accuracy).</li>
+                  </ul>
+                </div>
+                <div class="tl-project">
+                  <h4><i class='bx bx-book-content'></i> Knowledge Management &amp; Category Planning</h4>
+                  <ul>
+                    <li>Built a production knowledge management app with secure ingestion, search, citations, previews and access control.</li>
+                    <li>Developed Angular dashboards and FastAPI services for planning workflows, integrated with PostgreSQL and Azure Data Factory.</li>
+                  </ul>
+                </div>
+                <div class="tl-project">
+                  <h4><i class='bx bx-cloud-lightning'></i> Cloud, Backend &amp; Lakehouse</h4>
+                  <ul>
+                    <li>Built cloud-native services with AWS Lambda, Amazon Bedrock and Textract; optimised APIs and async workflows, reducing latency by <strong>~30–40%</strong>.</li>
+                    <li>Engineered <strong>Databricks Lakehouse</strong> pipelines (PySpark, Delta Lake, Unity Catalog) feeding AI-ready data into RAG systems.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <ul class="tag-list" aria-label="Technologies">
+                <li>Python</li><li>FastAPI</li><li>React</li><li>Angular</li><li>LangChain</li><li>Azure OpenAI</li><li>Azure AI Search</li><li>AWS Bedrock</li><li>PostgreSQL</li><li>Databricks</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="tl-item reveal">
+            <div class="tl-marker" aria-hidden="true"></div>
+            <div class="tl-card">
+              <div class="tl-head">
+                <div>
+                  <h3>Data Engineering Intern</h3>
+                  <p class="tl-org"><i class='bx bx-buildings'></i> Genpact · Bangalore</p>
+                </div>
+                <span class="tl-date">Jan 2024 — Jun 2024</span>
+              </div>
+              <ul class="tl-bullets">
+                <li>Developed a full-stack <strong>web scraping platform</strong> with React, Flask, PostgreSQL, REST APIs, LangChain and Azure OpenAI to extract, process and present structured and unstructured web content.</li>
+                <li>Built reusable frontend components and Python backend integrations for <strong>AI-powered conversational search</strong>, plus API testing, debugging and performance tuning.</li>
+                <li>Compared RAG implementations across Azure, AWS and GCP and presented the findings to senior teams; deployed on Azure VMs with Docker.</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies">
+                <li>React</li><li>Flask</li><li>PostgreSQL</li><li>LangChain</li><li>Azure OpenAI</li><li>Docker</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
       </div>
-   </dvi>
-   <dvi class="port-box mix data-science">
-    <div class="port-image">
-      <img src="./img/bycylce.png" alt="">
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-tag">03 — Projects</span>
+          <h2>Selected work</h2>
+          <p class="section-sub">Enterprise platforms I've built at Genpact, plus personal and academic projects with code and live dashboards.</p>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" data-filter="ai" aria-pressed="false">AI &amp; Enterprise</button>
+          <button class="filter-btn" data-filter="web" aria-pressed="false">Web Dev</button>
+          <button class="filter-btn" data-filter="data" aria-pressed="false">Data Analytics</button>
+        </div>
+
+        <div class="project-grid" id="project-grid">
+
+          <!-- Enterprise (no public links) -->
+          <article class="project-card featured" data-category="ai">
+            <div class="project-icon"><i class='bx bx-search-alt'></i></div>
+            <span class="project-badge">Enterprise · Genpact</span>
+            <h3>Enterprise RAG Platform</h3>
+            <p>Hybrid semantic and vector retrieval with LLM pipelines. Answer relevance up about 90% and retrieval latency down about 40%.</p>
+            <ul class="tag-list sm"><li>FastAPI</li><li>Azure AI Search</li><li>Azure OpenAI</li><li>LangChain</li></ul>
+          </article>
+
+          <article class="project-card featured" data-category="ai">
+            <div class="project-icon"><i class='bx bx-git-branch'></i></div>
+            <span class="project-badge">Enterprise · Genpact</span>
+            <h3>Agentic Forecasting Platform</h3>
+            <p>Seven coordinated AI agents automate the forecasting workflow, from EDA through model selection to the final forecast, with a conversational interface.</p>
+            <ul class="tag-list sm"><li>Multi-Agent</li><li>Python</li><li>FastAPI</li><li>LLMs</li></ul>
+          </article>
+
+          <article class="project-card featured" data-category="ai">
+            <div class="project-icon"><i class='bx bx-shield-quarter'></i></div>
+            <span class="project-badge">Enterprise · Genpact</span>
+            <h3>AI Insurance Analytics</h3>
+            <p>Risk scoring over financial and medical data with an explainable Bedrock recommendation engine. About 96% validation accuracy and about 99% less manual effort.</p>
+            <ul class="tag-list sm"><li>AWS Bedrock</li><li>XAI</li><li>Summarisation</li></ul>
+          </article>
+
+          <article class="project-card featured" data-category="ai web">
+            <div class="project-icon"><i class='bx bx-book-content'></i></div>
+            <span class="project-badge">Enterprise · Genpact</span>
+            <h3>Knowledge Management App</h3>
+            <p>A production app for secure document ingestion, search, citations, previews and access-controlled content.</p>
+            <ul class="tag-list sm"><li>React</li><li>FastAPI</li><li>PostgreSQL</li><li>RBAC</li></ul>
+          </article>
+
+          <article class="project-card featured" data-category="web">
+            <div class="project-icon"><i class='bx bx-grid-alt'></i></div>
+            <span class="project-badge">Enterprise · Genpact</span>
+            <h3>Category Planning Platform</h3>
+            <p>Angular dashboards and FastAPI services for planning workflows, role-based administration and monitoring.</p>
+            <ul class="tag-list sm"><li>Angular</li><li>FastAPI</li><li>Azure Data Factory</li></ul>
+          </article>
+
+          <article class="project-card featured" data-category="ai data">
+            <div class="project-icon"><i class='bx bx-data'></i></div>
+            <span class="project-badge">Enterprise · Genpact</span>
+            <h3>Databricks Lakehouse for AI</h3>
+            <p>Governed PySpark and Delta Lake pipelines that supply AI-ready structured and unstructured data to RAG applications.</p>
+            <ul class="tag-list sm"><li>Databricks</li><li>PySpark</li><li>Delta Lake</li><li>Unity Catalog</li></ul>
+          </article>
+
+          <!-- Personal / academic -->
+          <article class="project-card has-image" data-category="web">
+            <div class="project-thumb"><img src="./img/niit3.jpg" alt="HealthCare NU app preview" loading="lazy"></div>
+            <div class="project-body">
+              <h3>HealthCare NU</h3>
+              <p>A MERN-stack app that digitises college healthcare services for students and staff.</p>
+              <ul class="tag-list sm"><li>MongoDB</li><li>Express</li><li>React</li><li>Node</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/RiyazGhori123/NU_HC" target="_blank" rel="noopener"><i class='bx bxl-github'></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card has-image" data-category="data">
+            <div class="project-thumb"><img src="./img/r & d.png" alt="IoT data framework research preview" loading="lazy"></div>
+            <div class="project-body">
+              <h3>Optimised Framework for IoT Data</h3>
+              <p>A research project on a framework for analysing both static and rapidly streaming IoT data.</p>
+              <ul class="tag-list sm"><li>Big Data</li><li>Research</li></ul>
+              <div class="project-links">
+                <a href="https://docs.google.com/presentation/d/19_X66ADx_qppba62XKs7pTYD0NgYPI5kKRaTDHhalfQ/edit#slide=id.g24b5117ce25_2_155" target="_blank" rel="noopener"><i class='bx bx-link-external'></i> Slides</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card has-image" data-category="data">
+            <div class="project-thumb"><img src="./img/Story 1.png" alt="NYC Airbnb dashboard preview" loading="lazy"></div>
+            <div class="project-body">
+              <h3>NYC Airbnb Analysis</h3>
+              <p>SQL analysis of NYC Airbnb listings, presented as a Tableau story.</p>
+              <ul class="tag-list sm"><li>SQL</li><li>Tableau</li></ul>
+              <div class="project-links">
+                <a href="https://public.tableau.com/app/profile/riyaz.ghori.shaik/viz/NYC_airbnb_16883959763740/Story1" target="_blank" rel="noopener"><i class='bx bx-link-external'></i> Live</a>
+                <a href="https://github.com/RiyazGhori123/NYC_airbnb" target="_blank" rel="noopener"><i class='bx bxl-github'></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card has-image" data-category="data">
+            <div class="project-thumb"><img src="./img/amazon.png" alt="Amazon sales dashboard preview" loading="lazy"></div>
+            <div class="project-body">
+              <h3>Amazon Sales Analysis</h3>
+              <p>An interactive dashboard of Amazon sales across India.</p>
+              <ul class="tag-list sm"><li>Python</li><li>Tableau</li></ul>
+              <div class="project-links">
+                <a href="https://public.tableau.com/app/profile/riyaz.ghori.shaik/viz/AmazonSalesinIndia_16920837319800/Dashboard1" target="_blank" rel="noopener"><i class='bx bx-link-external'></i> Live</a>
+                <a href="https://github.com/RiyazGhori123/Amazon_Data_Analysis/tree/master" target="_blank" rel="noopener"><i class='bx bxl-github'></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card has-image" data-category="data">
+            <div class="project-thumb"><img src="./img/bycylce.png" alt="Bicycle sales dashboard preview" loading="lazy"></div>
+            <div class="project-body">
+              <h3>Bicycle Sales Analysis</h3>
+              <p>SQL-driven sales analysis with a Tableau dashboard.</p>
+              <ul class="tag-list sm"><li>SQL</li><li>Tableau</li></ul>
+              <div class="project-links">
+                <a href="https://public.tableau.com/app/profile/riyaz.ghori.shaik/viz/BycycleSalesDashboard/Dashboard1" target="_blank" rel="noopener"><i class='bx bx-link-external'></i> Live</a>
+                <a href="https://github.com/RiyazGhori123/Bicycle_Sales_Analysis_Sql" target="_blank" rel="noopener"><i class='bx bxl-github'></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card has-image" data-category="data">
+            <div class="project-thumb"><img src="./img/house.png" alt="House sales dashboard preview" loading="lazy"></div>
+            <div class="project-body">
+              <h3>House Sales Analysis</h3>
+              <p>Housing market trends explored in Excel and Tableau.</p>
+              <ul class="tag-list sm"><li>Excel</li><li>Tableau</li></ul>
+              <div class="project-links">
+                <a href="https://public.tableau.com/app/profile/riyaz.ghori.shaik/viz/HouseSalesDashboard_16896916943960/Dashboard1" target="_blank" rel="noopener"><i class='bx bx-link-external'></i> Live</a>
+                <a href="https://github.com/RiyazGhori123/Excel-Projects_/tree/master" target="_blank" rel="noopener"><i class='bx bxl-github'></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card has-image" data-category="data">
+            <div class="project-thumb"><img src="./img/Cofee order.png" alt="Coffee sales dashboard preview" loading="lazy"></div>
+            <div class="project-body">
+              <h3>Coffee Sales Analysis</h3>
+              <p>An Excel dashboard of coffee orders, revenue and customer trends.</p>
+              <ul class="tag-list sm"><li>Excel</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/RiyazGhori123/Excel-Projects_/tree/master" target="_blank" rel="noopener"><i class='bx bxl-github'></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card has-image" data-category="web">
+            <div class="project-thumb"><img src="./img/notepad .png" alt="Notepad web app preview" loading="lazy"></div>
+            <div class="project-body">
+              <h3>Notepad Web App</h3>
+              <p>A lightweight browser note-taking app.</p>
+              <ul class="tag-list sm"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/RiyazGhori123/NotepadAPP" target="_blank" rel="noopener"><i class='bx bxl-github'></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card has-image" data-category="data">
+            <div class="project-thumb"><img src="./img/tableaulogo.png" alt="Tableau logo" loading="lazy"></div>
+            <div class="project-body">
+              <h3>Tableau Public Gallery</h3>
+              <p>All of my published dashboards and data stories.</p>
+              <ul class="tag-list sm"><li>Tableau</li><li>Data Viz</li></ul>
+              <div class="project-links">
+                <a href="https://public.tableau.com/app/profile/riyaz.ghori.shaik" target="_blank" rel="noopener"><i class='bx bx-link-external'></i> View profile</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-tag">04 — Skills</span>
+          <h2>Tech I work with</h2>
+        </header>
+
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3><i class='bx bx-brain'></i> Generative AI &amp; LLMs</h3>
+            <ul class="chip-list">
+              <li>RAG</li><li>Agentic AI</li><li>LangChain</li><li>Prompt Engineering</li><li>LLM Evaluation</li><li>Embeddings</li><li>Vector Databases</li><li>Recommendation Systems</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><i class='bx bx-server'></i> Backend</h3>
+            <ul class="chip-list">
+              <li>Python</li><li>FastAPI</li><li>Flask</li><li>REST APIs</li><li>Microservices</li><li>Async Processing</li><li>Kafka</li><li>JWT &amp; RBAC</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><i class='bx bx-desktop'></i> Frontend</h3>
+            <ul class="chip-list">
+              <li>React</li><li>Angular</li><li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>State Management</li><li>Responsive UI</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><i class='bx bx-cloud'></i> Cloud &amp; DevOps</h3>
+            <ul class="chip-list">
+              <li>Azure OpenAI</li><li>Azure AI Search</li><li>AWS Bedrock</li><li>AWS Lambda</li><li>Textract</li><li>Blob Storage</li><li>Key Vault</li><li>Docker</li><li>CI/CD</li><li>Git &amp; GitHub</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><i class='bx bx-data'></i> Data Engineering &amp; Databases</h3>
+            <ul class="chip-list">
+              <li>Databricks</li><li>PySpark</li><li>Delta Lake</li><li>Unity Catalog</li><li>Azure Data Factory</li><li>ETL Pipelines</li><li>Data Modeling</li><li>PostgreSQL</li><li>MongoDB</li><li>SQL</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><i class='bx bx-wrench'></i> Tools &amp; Practices</h3>
+            <ul class="chip-list">
+              <li>System Design</li><li>Performance Optimisation</li><li>Unit Testing</li><li>Agile</li><li>Power Platform</li><li>Tableau</li><li>Postman</li><li>Figma</li><li>Java</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-tag">05 — Education &amp; Credentials</span>
+          <h2>Learning never stops</h2>
+        </header>
+
+        <div class="edu-grid">
+          <article class="edu-card reveal">
+            <i class='bx bxs-graduation'></i>
+            <div>
+              <span class="edu-date">Aug 2020 — May 2024</span>
+              <h3>B.Tech, Data Science</h3>
+              <p><a href="https://niituniversity.in/" target="_blank" rel="noopener">NIIT University</a>, Neemrana</p>
+              <p class="muted">CGPA 8.0 / 10 · House Captain, 2022–23</p>
+            </div>
+          </article>
+          <article class="edu-card reveal">
+            <i class='bx bx-badge-check'></i>
+            <div>
+              <span class="edu-date">Certification</span>
+              <h3>Databricks Data Engineer Associate</h3>
+              <p>Databricks</p>
+              <p class="muted">Lakehouse, Delta Lake, ETL &amp; data pipelines</p>
+            </div>
+          </article>
+          <article class="edu-card reveal">
+            <i class='bx bx-trophy'></i>
+            <div>
+              <span class="edu-date">Achievement</span>
+              <h3>Individual Value Driven Employee</h3>
+              <p>Genpact</p>
+              <p class="muted">For delivery quality, ownership and AI/ML project outcomes</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-wrap">
+          <div class="contact-intro reveal">
+            <span class="section-tag">06 — Contact</span>
+            <h2>Let's build something together</h2>
+            <p>Open to conversations about AI engineering, full-stack roles and interesting problems. The fastest way to reach me is email or LinkedIn.</p>
+
+            <ul class="contact-list">
+              <li>
+                <i class='bx bx-envelope'></i>
+                <div><span>Email</span><a href="mailto:riyazghori124@gmail.com">riyazghori124@gmail.com</a></div>
+                <button class="copy-btn" data-copy="riyazghori124@gmail.com" aria-label="Copy email address"><i class='bx bx-copy'></i></button>
+              </li>
+              <li>
+                <i class='bx bx-phone'></i>
+                <div><span>Phone</span><a href="tel:+918008809572">+91 80088 09572</a></div>
+              </li>
+              <li>
+                <i class='bx bxl-linkedin'></i>
+                <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/riyaz-ghori-shaik/" target="_blank" rel="noopener">in/riyaz-ghori-shaik</a></div>
+              </li>
+              <li>
+                <i class='bx bx-map'></i>
+                <div><span>Location</span><p>Bangalore, India</p></div>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="field-row">
+              <label class="field">
+                <span>Name</span>
+                <input type="text" name="name" autocomplete="name" required>
+              </label>
+              <label class="field">
+                <span>Email</span>
+                <input type="email" name="email" autocomplete="email" required>
+              </label>
+            </div>
+            <label class="field">
+              <span>Subject</span>
+              <input type="text" name="subject" placeholder="Role, project or just hello">
+            </label>
+            <label class="field">
+              <span>Message</span>
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary btn-block">Send message <i class='bx bx-send'></i></button>
+            <p class="form-note" id="form-note" role="status">This opens your email app with the message filled in.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Riyaz Ghori Shaik. Built with HTML, CSS &amp; JavaScript.</p>
+      <ul class="socials sm">
+        <li><a href="https://www.linkedin.com/in/riyaz-ghori-shaik/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a></li>
+        <li><a href="https://github.com/RiyazGhori123" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a></li>
+        <li><a href="https://public.tableau.com/app/profile/riyaz.ghori.shaik" target="_blank" rel="noopener" aria-label="Tableau Public"><i class='bx bx-line-chart'></i></a></li>
+      </ul>
     </div>
-    <div class="port-content">
-      <h3>BICYLCE SALES ANALYSIS USING SQL</h3>
-      <a href="https://public.tableau.com/app/profile/riyaz.ghori.shaik/viz/BycycleSalesDashboard/Dashboard1" target="_blank"><i class='bx bx-link-external'></i></a>
-      <a href="https://github.com/RiyazGhori123/Bicycle_Sales_Analysis_Sql" target="_blank"><i class='bx bxl-github' ></i></a>
-    </div>
- </dvi>
+  </footer>
 
- <dvi class="port-box mix data-science">
-  <div class="port-image">
-    <img src="./img/house.png" alt="">
-  </div>
-  <div class="port-content">
-    <h3>HOUSE DATA ANALYSIS</h3>
-    <a href="https://public.tableau.com/app/profile/riyaz.ghori.shaik/viz/HouseSalesDashboard_16896916943960/Dashboard1" target="_blank"><i class='bx bx-link-external'></i></a>
-    <a href="https://github.com/RiyazGhori123/Excel-Projects_/tree/master" target="_blank"><i class='bx bxl-github' ></i></a>
-  </div>
-</dvi>
+  <a href="#home" class="to-top" id="to-top" aria-label="Back to top"><i class='bx bx-up-arrow-alt'></i></a>
 
-
-    <dvi class="port-box mix data-science">
-      <div class="port-image">
-        <img src="./img/Cofee order.png" alt="">
-      </div>
-      <div class="port-content">
-        <h3>COFFEE SALES DATA ANALYSIS USING EXCEL</h3>
-        <a href=""><i class='bx bx-link-external'></i></a>
-        <a href="https://github.com/RiyazGhori123/Excel-Projects_/tree/master" target="_blank"><i class='bx bxl-github' ></i></a>
-      </div>
-   </dvi>
-
-  </div>
-</div>
-</section>
-
-   
-    <!-- Contact -->
-
-      <section id="contact" class="contact">
-        <div class="main-text scroll-scale">
-          <span>Let's Connect</span>
-          <h2>Contact Me</h2>
-        </div>
-
-        <div class="contact-info-wrapper scroll-scale">
-          <div class="contact-info-scroller">
-            <div class="contact-info-container">
-              <div class="contact-info-box">
-                <i class='bx bx-envelope contact-icon'></i>
-                <div class="contact-details">
-                  <h3>Email</h3>
-                  <a href="mailto:riyazghori124@gmail.com">riyazghori124@gmail.com</a>
-                </div>
-              </div>
-
-              <div class="contact-info-box">
-                <i class='bx bx-phone contact-icon'></i>
-                <div class="contact-details">
-                  <h3>Phone</h3>
-                  <a href="tel:+918008809572">+91 8008809572</a>
-                </div>
-              </div>
-
-              <div class="contact-info-box">
-                <i class='bx bxl-linkedin-square contact-icon'></i>
-                <div class="contact-details">
-                  <h3>LinkedIn</h3>
-                  <a href="https://www.linkedin.com/in/riyaz-ghori-shaik/" target="_blank">riyaz-ghori-shaik</a>
-                </div>
-              </div>
-
-              <div class="contact-info-box">
-                <i class='bx bxl-github contact-icon'></i>
-                <div class="contact-details">
-                  <h3>GitHub</h3>
-                  <a href="https://github.com/RiyazGhori123" target="_blank">RiyazGhori123</a>
-                </div>
-              </div>
-
-              <div class="contact-info-box">
-                <i class='bx bx-map contact-icon'></i>
-                <div class="contact-details">
-                  <h3>Location</h3>
-                  <p>NIIT University, Neemrana, Rajasthan</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <form action="mailto:riyazghori124@gmail.com" method="POST" enctype="text/plain" class="scroll-bottom">
-          <input type="text" name="name" placeholder="Your Name" required> 
-          <input type="email" name="email" placeholder="Your Email" required> 
-          <input type="tel" name="phone" placeholder="Phone Number" pattern="[0-9]{10}"> 
-          <textarea name="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
-          <div class="btn-box formBtn">
-            <button type="submit" class="btn">Send Message</button>
-          </div>
-        </form>    
-
-      </section>    
-
-      <!-- Footer website -->
-
-      <footer>
-        <p>
-          Copyright &copy; 2023 by Riyaz Ghori || All Right Reservd.
-        </p>
-        <a href="#home"><i class='bx bx-up-arrow-alt' ></i></a>
-      </footer>
-    <script src="mixitup.min.js"></script>
-    <script src="script.js"></script>
-    
+  <script src="script.js"></script>
 </body>
 </html>
